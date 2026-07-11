@@ -1,0 +1,9 @@
+CodeAlpha Stock Portfolio Tracker
+========================================
+
+AAPL x 2 = $360
+TSLA x 3 = $750
+GOOGL x 5 = $700
+
+Total Investment : $1810
+Generated On : 09-07-2026 08:50 PM
